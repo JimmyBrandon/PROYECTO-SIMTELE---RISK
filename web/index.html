@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1220">
+  <title>SIMTELE-RISK | Laboratorio numérico</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/controls.css">
+  <link rel="stylesheet" href="/theme.css">
+  <script defer src="/visualizations.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="shell" id="app-shell">
+    <aside class="sidebar" id="site-sidebar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="SIMTELE-RISK, panel general">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-copy"><b>SIMTELE</b><small><span class="brand-risk">RISK</span> · MÉTODOS NUMÉRICOS</small></span>
+      </a>
+      <div class="side-label">ESPACIO DE TRABAJO</div>
+      <nav aria-label="Secciones de la aplicación">
+        <a href="#inicio" data-nav="inicio" aria-label="Panel general" title="Panel general"><span class="nav-icon" aria-hidden="true">⌂</span><span class="nav-label">Panel general</span></a>
+        <a href="#proyecto" data-nav="proyecto" aria-label="Contexto del proyecto" title="Contexto del proyecto"><span class="nav-icon" aria-hidden="true">◎</span><span class="nav-label">Proyecto</span></a>
+        <a href="#caso/detencion" data-nav="caso/detencion" aria-label="Detención" title="Detención"><span class="nav-icon" aria-hidden="true">01</span><span class="nav-label">Detención</span></a>
+        <a href="#caso/deterioro" data-nav="caso/deterioro" aria-label="Deterioro" title="Deterioro"><span class="nav-icon" aria-hidden="true">02</span><span class="nav-label">Deterioro</span></a>
+        <a href="#caso/oscilaciones" data-nav="caso/oscilaciones" aria-label="Oscilaciones" title="Oscilaciones"><span class="nav-icon" aria-hidden="true">03</span><span class="nav-label">Oscilaciones</span></a>
+        <a href="#caso/sensores" data-nav="caso/sensores" aria-label="Sensores" title="Sensores"><span class="nav-icon" aria-hidden="true">04</span><span class="nav-label">Sensores</span></a>
+        <a href="#comparacion" data-nav="comparacion" aria-label="Comparación" title="Comparación"><span class="nav-icon" aria-hidden="true">⇄</span><span class="nav-label">Comparación</span></a>
+        <a href="#historial" data-nav="historial" aria-label="Historial" title="Historial"><span class="nav-icon" aria-hidden="true">↺</span><span class="nav-label">Historial</span></a>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot" aria-hidden="true"></span><span class="sidebar-bottom-label">Prototipo académico</span><small>Inspirado en Mi Teleférico</small></div>
+    </aside>
+    <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="Cerrar menú" hidden></button>
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-heading">
+          <button class="sidebar-toggle" id="menu-toggle" type="button" aria-label="Contraer menú" aria-expanded="true" aria-controls="site-sidebar" title="Contraer menú"><span aria-hidden="true">‹</span></button>
+          <div><span class="eyebrow">SIMULADOR INTEGRADOR</span><h1 id="page-title">Panel general</h1></div>
+        </div>
+      </header>
+      <div id="view" class="view"><div class="loading">Preparando el laboratorio…</div></div>
+      <footer>SIMTELE-RISK <span>·</span> Modelo educativo inspirado en el contexto de Mi Teleférico, La Paz, Bolivia</footer>
+    </main>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
